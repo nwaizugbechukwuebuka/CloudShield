@@ -83,7 +83,7 @@ pytz==2023.3
 schedule==1.2.0
 click==8.1.7
 python-dotenv==1.0.0
-orjson==3.9.10
+orjson==3.11.5
 python-json-logger==2.0.7
 colorlog==6.8.0
 loguru==0.7.2

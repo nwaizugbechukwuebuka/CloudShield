@@ -72,7 +72,7 @@ py-cpuinfo==9.0.0
 # ==========================
 # Templates & Formatting
 # ==========================
-markdown==3.5.1
+markdown==3.8.1
 beautifulsoup4==4.12.2
 
 # ==========================
